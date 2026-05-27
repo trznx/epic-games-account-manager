@@ -1,0 +1,114 @@
+.shortcut-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  /* Alt tarafa da rahatlaması için padding (8px) eklendi */
+  padding: 8px 8px 8px;
+}
+
+.shortcut-list.is-disabled {
+  opacity: .62;
+}
+
+.shortcut-row {
+  display: flex;
+  align-items: center;
+  /* CENTER yerine SPACE-BETWEEN yapıldı: İçerik tam sağa ve sola yaslanacak, hover tüm satırı kaplayacak */
+  justify-content: space-between;
+  /* Sağ ve sol padding artırılarak hover alanı kenarlara genişletildi, dikey padding ile satır rahatlatıldı */
+  padding: 6px 12px;
+  /* Minimum yükseklik biraz artırılarak ferah bir görünüm sağlandı */
+  min-height: 28px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  transition: background-color .16s ease;
+  font-size: 12px;
+}
+
+.shortcut-row:hover {
+  background: rgba(255, 255, 255, .05);
+}
+
+body[data-theme="light"] .shortcut-row:hover {
+  background: rgba(15, 23, 42, .05);
+}
+
+.shortcut-name {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.25;
+  min-height: 22px;
+}
+
+.shortcut-name .label-with-icon {
+  color: var(--text);
+}
+
+.shortcut-combo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  /* margin-left: auto zaten space-between ile desteklendi ama kalmasında sakınca yok */
+  margin-left: auto;
+  padding-left: 10px;
+  min-height: 22px;
+}
+
+.shortcut-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  padding: 3px 6px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  background: rgba(255, 255, 255, .04);
+  color: var(--text);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1;
+}
+
+body[data-theme="light"] .shortcut-key {
+  border-color: rgba(15, 23, 42, .12);
+  background: rgba(15, 23, 42, .03);
+}
+
+.shortcut-plus {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.settings-label-inline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.shortcut-section-toggle {
+  width: 30px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.shortcut-section-toggle .toggle-track {
+  border-radius: 999px;
+}
+
+.shortcut-section-toggle .toggle-track::after {
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+}
+
+.shortcut-section-toggle input:checked + .toggle-track::after {
+  transform: translateX(12px);
+}

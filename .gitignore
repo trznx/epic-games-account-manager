@@ -1,0 +1,102 @@
+# --- User Data & Secrets (root only) ---
+/Profiles/
+/security/
+/security/*.json
+/security/vault_config.json
+/security/recovery_key_history.json
+/security/pin_attempts.json
+/security/security_state.json
+/config.json
+/audit-log.json
+*.session
+*.token
+*.pcap
+*.log
+/_debug_path.txt
+/egs-vault-test-*/
+/docs/
+/.user-data/
+scratch/
+/others/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Environments ---
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Generated Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+Thumbs.db
+
+# --- Temp / Recovery / Local Scratch ---
+*.bak
+*.tmp
+*.temp
+/.git.broken/
+/.recovered-original-name-partial/
+/.recovery-repo/
+/.repo-meta/
+/.tmp-tests/
+/tests/scratch_*.py
+
+# --- Build / Packaging ---
+/dist/
+/build/
+/*.spec
+/*.exe
+/*.msi
+derle.bat
+
+# --- Epic Games Specific ---
+/EpicGamesLauncher/
+/Unreal Engine/
+*.egas
+
+# --- Scratch ---
+/scratch/

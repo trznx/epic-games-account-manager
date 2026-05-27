@@ -1,0 +1,12 @@
+@import url("styles/tokens.css");
+@import url("styles/base.css");
+@import url("styles/layout.css");
+@import url("styles/components.css");
+@import url("styles/accounts.css");
+@import url("styles/audit.css");
+@import url("styles/settings.css");
+@import url("styles/shortcuts.css");
+@import url("styles/about.css");
+@import url("styles/games.css");
+@import url("styles/stats.css");
+@import url("styles/update-modal.css");

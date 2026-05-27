@@ -1,0 +1,37 @@
+.update-modal {
+  max-width: 620px;
+}
+
+.update-modal-summary {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 14px;
+}
+
+.update-summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--surface-border);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.update-summary-row strong {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.update-summary-row.is-update-available {
+  border-color: rgba(245, 158, 11, .28);
+  background: rgba(245, 158, 11, .08);
+}
+
+.update-summary-highlight,
+.update-summary-row.is-update-available strong {
+  color: #f59e0b;
+}
