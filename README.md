@@ -13,6 +13,14 @@
 
 ## 🌍 English
 
+### Accounts Interface:
+<img width="1155" height="714" alt="image" src="https://github.com/user-attachments/assets/b87c2b88-ae11-43c9-b8e3-91563b29c714" />
+
+### PIN Protection:
+<img width="916" height="628" alt="image" src="https://github.com/user-attachments/assets/02832e1a-e560-4d38-abaf-55785497262c" />
+
+---
+
 **EGAM** is a modern, fast, and highly secure account management and switching utility designed specifically for Epic Games Launcher. If you share a PC or have multiple accounts for different games, EpicManager eliminates the hassle of manually logging in and out, dealing with 2FA, and restarting the launcher.
 
 ### ✨ Features
@@ -51,6 +59,15 @@ If you want to run the program using the source code or contribute to developmen
 ---
 
 ## 🇹🇷 Türkçe
+
+### Hesaplarım Arayüzü:
+<img width="1156" height="712" alt="image" src="https://github.com/user-attachments/assets/d42839d1-8eb2-49d8-804f-4b3b73a0601e" />
+
+### PIN Koruması:
+<img width="899" height="581" alt="image" src="https://github.com/user-attachments/assets/12a06667-0f16-479c-990e-e48112a82c92" />
+
+
+---
 
 **EGAM**, Epic Games Launcher için özel olarak tasarlanmış modern, hızlı ve son derece güvenli bir hesap yönetim ve değiştirme aracıdır. Eğer bilgisayarınızı başkalarıyla paylaşıyorsanız veya farklı oyunlar için birden fazla hesabınız varsa, EpicManager sayesinde sürekli çıkış yapma, şifre girme ve 2FA (İki Adımlı Doğrulama) ile uğraşma derdinden kurtulursunuz.
 
